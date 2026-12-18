@@ -72,6 +72,8 @@ npm test
 npm run pack                                     # creates dist/com.rgpaul.vlc.streamDeckPlugin
 ```
 
+GitHub Actions builds and tests every push. To release a version, update it in `manifest.json` and `package.json`, then publish a release on GitHub: the plugin gets attached to it automatically.
+
 ## Troubleshooting
 1. Check that you can connect and control the VLC-Player via your Webbrowser.
 2. Look at the latest file in the `logs` folder of the plugin (`%APPDATA%\Elgato\StreamDeck\Plugins\com.rgpaul.vlc.sdPlugin\logs` on Windows).
