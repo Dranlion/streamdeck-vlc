@@ -77,6 +77,13 @@ npm run pack                                     # creates dist/com.rgpaul.vlc.s
 2. Look at the latest file in the `logs` folder of the plugin (`%APPDATA%\Elgato\StreamDeck\Plugins\com.rgpaul.vlc.sdPlugin\logs` on Windows).
 3. Sometimes the Stream Deck has problems communicating with a plugin. Restarting the computer fixes the problem.
 
+## Contributors
++ [Ralph-Gordon Paul](https://github.com/RGPaul): original plugin
++ [Dranlion](https://github.com/Dranlion): version 2 (design, new keys, testing)
++ [Claude](https://claude.com) (Anthropic's AI): version 2 (code)
+
+The authors of the changes made to version 1 are in the [commit history](https://github.com/Dranlion/streamdeck-vlc/commits).
+
 ## Licence
 Stream Deck VLC Control is licenced under [The MIT License (MIT)](LICENSE) and is not officially associated with Elgato or the VideoLAN Organization.
 
