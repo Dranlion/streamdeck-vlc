@@ -1,37 +1,66 @@
 {
-  "Description": "Remote controlling the VLC media player.", 
-  "Name": "VLC Remote", 
-  "Category": "VLC Remote",
-  "com.rgpaul.vlc.title": {
-    "Name": "Title", 
-    "Tooltip": "Shows the current title."
-  },
-  "com.rgpaul.vlc.play_pause": {
-    "Name": "Play / Pause", 
-    "Tooltip": "Starts or pauses playback."
-  },
-  "com.rgpaul.vlc.play": {
-    "Name": "Play", 
-    "Tooltip": "Starts playback."
-  },
-  "com.rgpaul.vlc.pause": {
-    "Name": "Pause", 
-    "Tooltip": "Pauses playback."
-  },
-  "com.rgpaul.vlc.next": {
-    "Name": "Next", 
-    "Tooltip": "Jump to next track."
-  },
-  "com.rgpaul.vlc.prev": {
-    "Name": "Previous", 
-    "Tooltip": "Jump to previous track."
-  },
-  "com.rgpaul.vlc.volumeup": {
-    "Name": "Volume Up", 
-    "Tooltip": "Increase the volume."
-  },
-  "com.rgpaul.vlc.volumedown": {
-    "Name": "Volume Down", 
-    "Tooltip": "Decrease the volume."
-  }
+	"Description": "Remote controlling the VLC media player.",
+	"Name": "VLC Remote",
+	"Category": "VLC Remote",
+	"com.rgpaul.vlc.title": {
+		"Name": "Title",
+		"Tooltip": "Shows the current title."
+	},
+	"com.rgpaul.vlc.play": {
+		"Name": "Play",
+		"Tooltip": "Starts playback."
+	},
+	"com.rgpaul.vlc.pause": {
+		"Name": "Pause",
+		"Tooltip": "Pauses playback."
+	},
+	"com.rgpaul.vlc.next": {
+		"Name": "Next",
+		"Tooltip": "Jump to next track."
+	},
+	"com.rgpaul.vlc.prev": {
+		"Name": "Previous",
+		"Tooltip": "Jump to previous track."
+	},
+	"com.rgpaul.vlc.volumeup": {
+		"Name": "Volume Up",
+		"Tooltip": "Increase the volume."
+	},
+	"com.rgpaul.vlc.volumedown": {
+		"Name": "Volume Down",
+		"Tooltip": "Decrease the volume."
+	},
+	"com.rgpaul.vlc.playpause": {
+		"Name": "Play / Pause",
+		"Tooltip": "Starts or pauses playback."
+	},
+	"com.rgpaul.vlc.backward": {
+		"Name": "Skip Backward",
+		"Tooltip": "Jump back 10, 20 or 30 seconds."
+	},
+	"com.rgpaul.vlc.forward": {
+		"Name": "Skip Forward",
+		"Tooltip": "Jump ahead 10, 20 or 30 seconds."
+	},
+	"com.rgpaul.vlc.delete": {
+		"Name": "Delete Media",
+		"Tooltip": "Hold for 3 seconds to delete the media being played."
+	},
+	"Localization": {
+		"delete": {
+			"noMedia": "No media",
+			"mediaChanged": "Media\nchanged",
+			"notLocalFile": "Not a\nlocal file",
+			"vlcBusy": "VLC\nis busy",
+			"noPassword": "No\npassword",
+			"unauthorized": "Wrong\npassword",
+			"unreachable": "VLC not\nreachable",
+			"unexpected": "VLC error",
+			"notFound": "File\nnot found",
+			"noBin": "No\nrecycle bin",
+			"cancelled": "Cancelled",
+			"inUse": "File\nin use",
+			"failed": "Failed"
+		}
+	}
 }
