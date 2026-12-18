@@ -28,6 +28,9 @@ The key has three modes:
 
 Everything goes through VLC's web interface, which gives the path of the file; the plugin itself deletes the file. Stream Deck and VLC therefore have to run on the same computer for this key.
 
+## Installing the plugin
+Download [com.rgpaul.vlc.streamDeckPlugin](release/com.rgpaul.vlc.streamDeckPlugin) and double-click it.
+
 ## Installing on Windows
 
 ### Activating the Web Interface

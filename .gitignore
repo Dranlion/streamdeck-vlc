@@ -1,6 +1,7 @@
 node_modules/
 dist/
 *.streamDeckPlugin
+!release/*.streamDeckPlugin
 com.rgpaul.vlc.sdPlugin/bin/
 com.rgpaul.vlc.sdPlugin/logs/
 .DS_Store
