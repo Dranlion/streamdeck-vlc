@@ -1,0 +1,66 @@
+{
+	"Description": "Contrôle du lecteur multimédia VLC.",
+	"Name": "VLC Remote",
+	"Category": "VLC Remote",
+	"com.rgpaul.vlc.title": {
+		"Name": "Titre",
+		"Tooltip": "Affiche le titre en cours."
+	},
+	"com.rgpaul.vlc.play": {
+		"Name": "Lecture",
+		"Tooltip": "Lance la lecture."
+	},
+	"com.rgpaul.vlc.pause": {
+		"Name": "Pause",
+		"Tooltip": "Met la lecture en pause."
+	},
+	"com.rgpaul.vlc.playpause": {
+		"Name": "Lecture / Pause",
+		"Tooltip": "Lance la lecture ou la met en pause."
+	},
+	"com.rgpaul.vlc.next": {
+		"Name": "Suivant",
+		"Tooltip": "Passe au média suivant."
+	},
+	"com.rgpaul.vlc.prev": {
+		"Name": "Précédent",
+		"Tooltip": "Revient au média précédent."
+	},
+	"com.rgpaul.vlc.backward": {
+		"Name": "Reculer",
+		"Tooltip": "Recule de 10, 20 ou 30 secondes."
+	},
+	"com.rgpaul.vlc.forward": {
+		"Name": "Avancer",
+		"Tooltip": "Avance de 10, 20 ou 30 secondes."
+	},
+	"com.rgpaul.vlc.volumeup": {
+		"Name": "Volume +",
+		"Tooltip": "Augmente le volume."
+	},
+	"com.rgpaul.vlc.volumedown": {
+		"Name": "Volume -",
+		"Tooltip": "Baisse le volume."
+	},
+	"com.rgpaul.vlc.delete": {
+		"Name": "Supprimer le média",
+		"Tooltip": "Rester appuyé 3 secondes pour supprimer le média en cours de lecture."
+	},
+	"Localization": {
+		"delete": {
+			"noMedia": "Aucun\nmédia",
+			"mediaChanged": "Média\nchangé",
+			"notLocalFile": "Pas un\nfichier local",
+			"vlcBusy": "VLC\noccupé",
+			"noPassword": "Pas de mot\nde passe",
+			"unauthorized": "Mauvais mot\nde passe",
+			"unreachable": "VLC\ninjoignable",
+			"unexpected": "Erreur VLC",
+			"notFound": "Fichier\nintrouvable",
+			"noBin": "Pas de\ncorbeille",
+			"cancelled": "Annulé",
+			"inUse": "Fichier\nutilisé",
+			"failed": "Échec"
+		}
+	}
+}

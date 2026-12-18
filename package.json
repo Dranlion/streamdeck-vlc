@@ -1,0 +1,27 @@
+{
+  "name": "streamdeck-vlc",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Stream Deck plugin to control VLC media player",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "validate": "streamdeck validate com.rgpaul.vlc.sdPlugin",
+    "pack": "npm run typecheck && npm test && npm run build && streamdeck pack com.rgpaul.vlc.sdPlugin --output dist --force"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.7",
+    "@elgato/streamdeck": "^3.0.8",
+    "@elgato/utils": "^0.7.1",
+    "@types/node": "^24.19.5",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

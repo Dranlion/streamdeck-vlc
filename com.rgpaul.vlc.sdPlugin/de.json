@@ -1,37 +1,66 @@
 {
-  "Description": "Ermöglicht die Steuerung des VLC media player.", 
-  "Name": "VLC Remote", 
-  "Category": "VLC Remote",
-  "com.rgpaul.vlc.title": {
-    "Name": "Title", 
-    "Tooltip": "Zeigt den aktuellen Titel an."
-  },
-  "com.rgpaul.vlc.play_pause": {
-    "Name": "Play / Pause", 
-    "Tooltip": "Startet oder pausiert die Wiedergabe."
-  },
-  "com.rgpaul.vlc.play": {
-    "Name": "Play", 
-    "Tooltip": "Startet die Wiedergabe."
-  },
-  "com.rgpaul.vlc.pause": {
-    "Name": "Pause", 
-    "Tooltip": "Pausiert die Wiedergabe."
-  },
-  "com.rgpaul.vlc.next": {
-    "Name": "Next", 
-    "Tooltip": "Zum nächsten Lied springen."
-  },
-  "com.rgpaul.vlc.prev": {
-    "Name": "Previous", 
-    "Tooltip": "Zum vorherigen Lied springen."
-  },
-  "com.rgpaul.vlc.volumeup": {
-    "Name": "Volume Up", 
-    "Tooltip": "Lautstärke erhöhen."
-  },
-  "com.rgpaul.vlc.volumedown": {
-    "Name": "Volume Down", 
-    "Tooltip": "Lautstärke veringern."
-  }
+	"Description": "Ermöglicht die Steuerung des VLC media player.",
+	"Name": "VLC Remote",
+	"Category": "VLC Remote",
+	"com.rgpaul.vlc.title": {
+		"Name": "Title",
+		"Tooltip": "Zeigt den aktuellen Titel an."
+	},
+	"com.rgpaul.vlc.play": {
+		"Name": "Play",
+		"Tooltip": "Startet die Wiedergabe."
+	},
+	"com.rgpaul.vlc.pause": {
+		"Name": "Pause",
+		"Tooltip": "Pausiert die Wiedergabe."
+	},
+	"com.rgpaul.vlc.next": {
+		"Name": "Next",
+		"Tooltip": "Zum nächsten Lied springen."
+	},
+	"com.rgpaul.vlc.prev": {
+		"Name": "Previous",
+		"Tooltip": "Zum vorherigen Lied springen."
+	},
+	"com.rgpaul.vlc.volumeup": {
+		"Name": "Volume Up",
+		"Tooltip": "Lautstärke erhöhen."
+	},
+	"com.rgpaul.vlc.volumedown": {
+		"Name": "Volume Down",
+		"Tooltip": "Lautstärke veringern."
+	},
+	"com.rgpaul.vlc.playpause": {
+		"Name": "Play / Pause",
+		"Tooltip": "Startet oder pausiert die Wiedergabe."
+	},
+	"com.rgpaul.vlc.backward": {
+		"Name": "Zurückspringen",
+		"Tooltip": "10, 20 oder 30 Sekunden zurückspringen."
+	},
+	"com.rgpaul.vlc.forward": {
+		"Name": "Vorspringen",
+		"Tooltip": "10, 20 oder 30 Sekunden vorspringen."
+	},
+	"com.rgpaul.vlc.delete": {
+		"Name": "Medium löschen",
+		"Tooltip": "3 Sekunden gedrückt halten, um das aktuelle Medium zu löschen."
+	},
+	"Localization": {
+		"delete": {
+			"noMedia": "Kein\nMedium",
+			"mediaChanged": "Medium\ngewechselt",
+			"notLocalFile": "Keine\nlokale Datei",
+			"vlcBusy": "VLC ist\nbeschäftigt",
+			"noPassword": "Kein\nPasswort",
+			"unauthorized": "Falsches\nPasswort",
+			"unreachable": "VLC nicht\nerreichbar",
+			"unexpected": "VLC-Fehler",
+			"notFound": "Datei nicht\ngefunden",
+			"noBin": "Kein\nPapierkorb",
+			"cancelled": "Abge-\nbrochen",
+			"inUse": "Datei\nbelegt",
+			"failed": "Fehler"
+		}
+	}
 }
